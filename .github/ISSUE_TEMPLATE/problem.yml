@@ -1,0 +1,28 @@
+name: Something isn't working
+description: Tell us what went wrong in Overworld Desktop.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Please leave out passwords, keys and private messages.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you were doing, what you expected, and what you saw instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Your computer
+      options: [Windows 11, Mac, Linux]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Overworld's version
+      description: It's in Settings, under This computer.
+    validations:
+      required: true
